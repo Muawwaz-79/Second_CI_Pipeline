@@ -1,8 +1,12 @@
 import importlib
+import os
+import sys
 
-# File name starts with a digit, so normal import does not work.
-# Use importlib as given in the assignment.
+# Programs are in codes/, tests are in test_cases/
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "codes"))
+
 module = importlib.import_module("31_pangram")
+
 
 
 def test_pangram_true():
